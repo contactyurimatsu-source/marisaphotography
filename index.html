@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maris — Photography</title>
+  <meta name="description" content="Photographer for business events, social events and business portraits. Available for freelance commissions in Germany and abroad.">
+  <link rel="preload" href="Fonts/Manrope/Manrope-VariableFont_wght.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ============ MASTHEAD (same on every page) ============ -->
+  <header class="masthead on-paper">
+    <nav class="masthead__nav" aria-label="Main">
+      <a href="index.html#work">Work</a>
+      <a href="travel.html">Travel</a>
+      <a href="about.html">About</a>
+    </nav>
+    <a class="masthead__mark" href="index.html">Maris</a>
+    <div class="masthead__right">
+      <div class="masthead__lang" aria-label="Language">
+        <span aria-current="true">EN</span>
+        <span class="is-soon" title="German version coming soon">DE</span>
+      </div>
+      <a class="masthead__cta" href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ COVER (paper) ============
+         The portrait is a cut-out PNG (transparent background) that stands
+         in front of the name, like a magazine cover. -->
+    <section class="cover paper" aria-label="Introduction">
+      <h1 class="cover__name" aria-label="Maris, photographer">Maris</h1>
+
+      <figure class="photo photo--cutout cover__portrait">
+        <img src="images/maris-cover.png" alt="Maris, looking back over her shoulder" width="600" height="1359" fetchpriority="high">
+      </figure>
+
+      <div class="cover__left">
+        <a class="byline" href="about.html">
+          <span class="photo byline__img"><img src="images/maris-byline.jpg" alt="" width="240" height="240"></span>
+          <span class="byline__text">
+            <span class="byline__by">Words and pictures by</span>
+            <span class="byline__name">Maris</span>
+            <span class="byline__more">About me</span>
+          </span>
+        </a>
+        <p class="kicker">Event and business<br>photographer,<br>Germany</p>
+      </div>
+
+      <div class="cover__right">
+        <p class="cover__headline">Pictures your people will actually like.</p>
+        <p class="kicker">Conferences, parties<br>and portraits.</p>
+        <a class="link" href="#contact">Book a shoot</a>
+      </div>
+    </section>
+
+    <!-- ============ THE THREE SERIES (ink) — visible on the first screen ============ -->
+    <section class="series-band ink" id="work" aria-label="Work">
+      <a class="entry" href="#business-events">
+        <span class="photo entry__img"><img src="images/placeholders/business-events-1.jpg" alt="Placeholder: keynote speaker on stage" width="1200" height="1500"></span>
+        <span class="entry__text">
+          <span class="entry__no">01 &nbsp; Events</span>
+          <span class="entry__title">Business events</span>
+          <span class="entry__more">See the series</span>
+        </span>
+      </a>
+      <a class="entry" href="#social-events">
+        <span class="photo entry__img"><img src="images/placeholders/social-events-1.jpg" alt="Placeholder: guests dancing at a party" width="1200" height="1600"></span>
+        <span class="entry__text">
+          <span class="entry__no">02 &nbsp; Celebrations</span>
+          <span class="entry__title">Social events</span>
+          <span class="entry__more">See the series</span>
+        </span>
+      </a>
+      <a class="entry" href="#business-photography">
+        <span class="photo entry__img"><img src="images/business-signing.jpg" alt="Three people shaking hands at a contract signing" width="2400" height="1600" style="object-position: 58% 50%"></span>
+        <span class="entry__text">
+          <span class="entry__no">03 &nbsp; Portraits</span>
+          <span class="entry__title">Business photography</span>
+          <span class="entry__more">See the series</span>
+        </span>
+      </a>
+    </section>
+
+    <!-- ============ FEATURED SPREAD (paper) ============ -->
+    <section class="spread paper" id="business-events" aria-labelledby="spread-title">
+      <p class="spread__meta">Featured story<br>Business photography</p>
+      <figure class="photo spread__main">
+        <img src="images/business-signing.jpg" alt="A handshake across the table after signing a contract, in a room overlooking canal houses" width="2400" height="1600" loading="lazy">
+      </figure>
+      <h2 class="spread__title" id="spread-title">
+        <!-- Two copies of the title: light where it crosses the photograph, dark where it sits on paper -->
+        <span class="spread__t spread__t--photo">The<br>signing</span>
+        <span class="spread__t spread__t--paper" aria-hidden="true">The<br>signing</span>
+      </h2>
+      <figure class="photo spread__second">
+        <img src="images/placeholders/feature-2.jpg" alt="Placeholder: speaker backstage before going on" width="1200" height="1500" loading="lazy">
+      </figure>
+      <div class="spread__text">
+        <p class="dropcap">A contract, three signatures and one handshake. Placeholder text: a few lines about the client and the day, written the way a magazine would introduce it.</p>
+        <a class="link" href="#business-events">Read the story</a>
+      </div>
+    </section>
+
+    <!-- ============ TWO MORE STORIES (paper) ============ -->
+    <section class="pair paper" aria-label="More stories">
+      <article class="pair__item" id="social-events">
+        <figure class="photo pair__img">
+          <img src="images/placeholders/social-events-2.jpg" alt="Placeholder: a toast at a dinner table" width="1300" height="1300" loading="lazy">
+        </figure>
+        <p class="pair__meta">Social events</p>
+        <h3 class="pair__title">A wedding in the garden</h3>
+        <p class="pair__text">Placeholder text: a few lines about the day and the people in it.</p>
+      </article>
+      <article class="pair__item pair__item--low" id="business-photography">
+        <figure class="photo pair__img">
+          <img src="images/placeholders/business-photography-2.jpg" alt="Placeholder: team at work in an office" width="1200" height="1500" loading="lazy">
+        </figure>
+        <p class="pair__meta">Business photography</p>
+        <h3 class="pair__title">New faces for a design studio</h3>
+        <p class="pair__text">Placeholder text: what the client needed and how the portraits are used.</p>
+      </article>
+    </section>
+
+    <!-- ============ TRAVEL TEASER (quiet, links to its own page) ============ -->
+    <section class="aside-travel ink" aria-label="Travel">
+      <a class="aside-travel__link" href="travel.html">
+        <span class="photo aside-travel__img"><img src="images/travel-japan.jpg" alt="" width="2400" height="1350" loading="lazy"></span>
+        <span class="aside-travel__text">
+          <span class="aside-travel__label">Between commissions</span>
+          <span class="aside-travel__title">Travel notes</span>
+          <span class="link">See the travel pictures</span>
+        </span>
+      </a>
+    </section>
+
+    <!-- ============ CLOSING PORTRAIT + CONTACT (paper) ============ -->
+    <section class="closing paper" id="contact" aria-labelledby="contact-title">
+      <figure class="photo closing__img">
+        <img src="images/placeholders/closing-portrait.jpg" alt="Placeholder: portrait of Maris" width="1600" height="1400" loading="lazy">
+      </figure>
+      <div class="closing__text">
+        <h2 class="closing__title" id="contact-title">Book a shoot.</h2>
+        <p class="kicker">Tell me the date, the place<br>and what it's for.</p>
+        <dl class="contact-list">
+          <dt>Email</dt><dd><a href="mailto:hello@example.com">hello@example.com</a></dd>
+          <dt>Instagram</dt><dd><a href="#">@yourhandle</a></dd>
+          <dt>Based in</dt><dd>Germany, travelling on request</dd>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer ink">
+    <p>© 2026 Maris</p>
+    <p><a href="about.html">About</a> &nbsp; <a href="travel.html">Travel</a> &nbsp; <a href="#main">Back to top</a></p>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
