@@ -10,8 +10,12 @@ Portfolio website for freelance event and business photography. Plain HTML, CSS 
 
 ## Publishing with GitHub Pages
 
-In the repository on GitHub, go to **Settings → Pages**, set **Source** to **Deploy from a branch**,
-choose **main** and **/ (root)**, and save (once). After that, every push to `main` updates the site.
+The workflow in `.github/workflows/static.yml` publishes the site every time `main` is pushed.
+In the repository on GitHub, **Settings → Pages → Source** must be set to **GitHub Actions**.
+
+If a deploy fails, don't use "Re-run jobs": a re-run finds the artifact from the first attempt as well
+and fails with "Multiple artifacts named github-pages". Start a fresh run instead
+(Actions → Deploy static content to Pages → Run workflow), or push a new commit.
 
 ## Adding photos
 
