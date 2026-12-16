@@ -35,7 +35,7 @@
 
     <section class="travel-grid ink" aria-label="Travel photographs">
       <figure class="t1">
-        <span class="photo"><img src="images/travel-japan.jpg" alt="Vending machines lit up in a shopping arcade in Japan" width="2400" height="1350"></span>
+        <span class="photo"><img data-series="travel" data-index="0" src="images/travel-japan.jpg" alt="Vending machines lit up in a shopping arcade in Japan" width="2400" height="1350"></span>
         <figcaption>Japan</figcaption>
       </figure>
       <figure class="t2">
@@ -58,6 +58,17 @@
     <p><a href="index.html">Home</a> &nbsp; <a href="about.html">About</a> &nbsp; <a href="#main">Back to top</a></p>
   </footer>
 
+  <script type="application/json" id="series-data">
+  {
+    "travel": {
+      "kicker": "Travel", "title": "Travel notes", "place": "Japan", "client": "",
+      "text": "Personal work from the road.",
+      "photos": [
+        { "src": "images/travel-japan.jpg", "alt": "Vending machines lit up in a shopping arcade", "caption": "Vending machines in a shopping arcade." }
+      ]
+    }
+  }
+  </script>
   <script src="js/main.js" defer></script>
 </body>
 </html>

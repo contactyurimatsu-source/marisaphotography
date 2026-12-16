@@ -94,7 +94,7 @@
     <section class="spread paper" id="business-events" aria-labelledby="spread-title">
       <p class="spread__meta">Featured story<br>Business events, Cologne, November 2026</p>
       <figure class="photo spread__main">
-        <img src="images/twin-vote-back.jpg" alt="Guests at the Fördermittel Experten Konferenz raise red and green cards to vote" width="2400" height="1350" loading="lazy">
+        <img data-series="twin" data-index="0" src="images/twin-vote-back.jpg" alt="Guests at the Fördermittel Experten Konferenz raise red and green cards to vote" width="2400" height="1350" loading="lazy">
       </figure>
       <h2 class="spread__title" id="spread-title">
         <!-- Two copies of the title: light where it crosses the photograph, dark where it sits on paper -->
@@ -102,7 +102,7 @@
         <span class="spread__t spread__t--paper" aria-hidden="true">Red card,<br>green card</span>
       </h2>
       <figure class="photo spread__second">
-        <img src="images/twin-speaker.jpg" alt="A speaker in a brown suit leans in to answer a guest's question" width="1800" height="1467" loading="lazy">
+        <img data-series="twin" data-index="1" src="images/twin-speaker.jpg" alt="A speaker in a brown suit leans in to answer a guest's question" width="1800" height="1467" loading="lazy">
       </figure>
       <div class="spread__text">
         <p class="dropcap">Grant-funding experts met for Twin's Fördermittel Experten Konferenz at smartvillage Köln-Mülheim on 12 November 2026: talks, a panel, hands-on sessions, and a room that voted with red and green cards.</p>
@@ -113,19 +113,19 @@
     <!-- ============ MORE FROM THE DAY (paper) ============ -->
     <section class="gallery paper" id="twin-gallery" aria-label="More photographs from the Twin conference">
       <figure class="gallery__item g1">
-        <span class="photo"><img src="images/twin-vote-room.jpg" alt="The whole room raises red and green cards" width="2400" height="1350" loading="lazy"></span>
+        <span class="photo"><img data-series="twin" data-index="2" src="images/twin-vote-room.jpg" alt="The whole room raises red and green cards" width="2400" height="1350" loading="lazy"></span>
         <figcaption>The whole room votes.</figcaption>
       </figure>
       <figure class="gallery__item g2">
-        <span class="photo"><img src="images/twin-team.jpg" alt="Six men in suits laughing together against a red wall" width="2000" height="1186" loading="lazy"></span>
+        <span class="photo"><img data-series="twin" data-index="3" src="images/twin-team.jpg" alt="Six men in suits laughing together against a red wall" width="2000" height="1186" loading="lazy"></span>
         <figcaption>Speakers and hosts at the end of the day.</figcaption>
       </figure>
       <figure class="gallery__item g3">
-        <span class="photo"><img src="images/twin-panel.jpg" alt="A panellist speaks into a microphone while two others listen" width="2000" height="1125" loading="lazy"></span>
+        <span class="photo"><img data-series="twin" data-index="4" src="images/twin-panel.jpg" alt="A panellist speaks into a microphone while two others listen" width="2000" height="1125" loading="lazy"></span>
         <figcaption>The panel.</figcaption>
       </figure>
       <figure class="gallery__item g4">
-        <span class="photo"><img src="images/twin-question.jpg" alt="A guest in a cap asks a question from the floor" width="2000" height="1125" loading="lazy"></span>
+        <span class="photo"><img data-series="twin" data-index="5" src="images/twin-question.jpg" alt="A guest in a cap asks a question from the floor" width="2000" height="1125" loading="lazy"></span>
         <figcaption>A question from the floor.</figcaption>
       </figure>
     </section>
@@ -134,19 +134,27 @@
     <section class="pair paper" aria-label="More stories">
       <article class="pair__item" id="social-events">
         <figure class="photo pair__img">
-          <img src="images/social-stilt-walkers.jpg" alt="Stilt walkers in silver and black costumes reach down to a child at a street parade" width="2400" height="1600" loading="lazy">
+          <img data-series="corso" data-index="0" src="images/social-stilt-walkers.jpg" alt="Stilt walkers in silver and black costumes reach down to a child at a street parade" width="2400" height="1600" loading="lazy">
         </figure>
-        <p class="pair__meta">Social events</p>
-        <h3 class="pair__title">The parade comes to town</h3>
-        <p class="pair__text">Placeholder text: where and when, and what the day was like.</p>
+        <p class="pair__meta">Social events, Haarlem</p>
+        <h3 class="pair__title">Bloemencorso Haarlem</h3>
+        <p class="pair__text">Stilt walkers, costumes and crowds as the flower parade comes through Haarlem.</p>
       </article>
       <article class="pair__item pair__item--low" id="business-photography">
         <figure class="photo pair__img">
-          <img src="images/business-signing.jpg" alt="A handshake across the table after signing a contract, in a room overlooking canal houses" width="2400" height="1600" loading="lazy">
+          <img data-series="signing" data-index="0" src="images/business-signing.jpg" alt="A handshake across the table after signing a contract, in a room overlooking canal houses" width="2400" height="1600" loading="lazy">
         </figure>
         <p class="pair__meta">Business photography</p>
         <h3 class="pair__title">The signing</h3>
         <p class="pair__text">A contract, three signatures and one handshake. Placeholder text: a few lines about the client.</p>
+      </article>
+      <article class="pair__item pair__item--wide" id="spaarnestad-concert">
+        <figure class="photo pair__img">
+          <img data-series="concert" data-index="0" src="images/social-canal-concert.jpg" alt="Boats full of people on the water in front of a lit concert stage at dusk" width="2400" height="1600" loading="lazy">
+        </figure>
+        <p class="pair__meta">Social events, press, Haarlem</p>
+        <h3 class="pair__title">Spaarnestad Concert</h3>
+        <p class="pair__text">An open-air concert on the water, photographed as the event's press photographer and journalist.</p>
       </article>
     </section>
 
@@ -184,6 +192,79 @@
     <p><a href="about.html">About</a> &nbsp; <a href="travel.html">Travel</a> &nbsp; <a href="#main">Back to top</a></p>
   </footer>
 
+
+  <!-- ============ PHOTO SERIES FOR THE POP-UP VIEWER ============
+       Edit the text here: series title, place, story and a caption per photo.
+       "src" is the photo file; the first photo of each series is the one on the page. -->
+  <script type="application/json" id="series-data">
+  {
+    "twin": {
+      "kicker": "Business events",
+      "title": "Fördermittel Experten Konferenz",
+      "place": "smartvillage Köln-Mülheim, 12 November 2026",
+      "client": "Client: Twin",
+      "text": "A day of talks, a panel and hands-on sessions for grant-funding experts. Guests voted on questions with red and green cards.",
+      "photos": [
+        { "src": "images/twin-vote-back.jpg", "alt": "Guests raise red and green cards to vote", "caption": "The room votes with red and green cards." },
+        { "src": "images/twin-speaker.jpg", "alt": "A speaker leans in to answer a guest", "caption": "A speaker leans in to answer a question at the table." },
+        { "src": "images/twin-vote-room.jpg", "alt": "The whole room raises red and green cards", "caption": "The whole room votes." },
+        { "src": "images/twin-team.jpg", "alt": "Six men laughing together against a red wall", "caption": "Speakers and hosts at the end of the day." },
+        { "src": "images/twin-panel.jpg", "alt": "A panellist speaks while two others listen", "caption": "The panel." },
+        { "src": "images/twin-question.jpg", "alt": "A guest in a cap asks a question", "caption": "A question from the floor." },
+        { "src": "images/twin-on-stage.jpg", "alt": "Four presenters smiling on stage", "caption": "The presenters after the hands-on session." },
+        { "src": "images/twin-networking.jpg", "alt": "Guests talking at a standing table", "caption": "Talking it over between sessions." }
+      ]
+    },
+    "corso": {
+      "kicker": "Social events",
+      "title": "Bloemencorso Haarlem",
+      "place": "Haarlem",
+      "client": "",
+      "text": "The flower parade comes through Haarlem: stilt walkers, costumes and crowds along the route.",
+      "photos": [
+        { "src": "images/social-stilt-walkers.jpg", "alt": "Stilt walkers reach down to a child", "caption": "Two stilt walkers reach down to a child in the crowd." },
+        { "src": "images/corso-stilts-sky.jpg", "alt": "Stilt walkers in silver and black against the sky", "caption": "Silver and black, high above the street." },
+        { "src": "images/corso-costumes.jpg", "alt": "Women in traditional costume along the route", "caption": "Traditional costumes along the route." },
+        { "src": "images/corso-stilt-walker.jpg", "alt": "A stilt walker in yellow walks down a shopping street", "caption": "A stilt walker in yellow above the shopping street." },
+        { "src": "images/corso-bees.jpg", "alt": "A bee costume and a giant bee float", "caption": "The bees arrive." }
+      ]
+    },
+    "concert": {
+      "kicker": "Social events, press",
+      "title": "Spaarnestad Concert",
+      "place": "Haarlem",
+      "client": "Hired as press photographer and journalist",
+      "text": "An open-air concert on the water. Much of the audience watched from boats moored in front of the stage.",
+      "photos": [
+        { "src": "images/social-canal-concert.jpg", "alt": "Boats in front of a lit stage at dusk", "caption": "The boats fill up as the light goes." },
+        { "src": "images/concert-stage-day.jpg", "alt": "The stage and boats in daylight", "caption": "Before the concert: the stage and the first boats." },
+        { "src": "images/concert-orchestra.jpg", "alt": "The orchestra on stage under green light", "caption": "On stage." }
+      ]
+    },
+    "signing": {
+      "kicker": "Business photography",
+      "title": "The signing",
+      "place": "",
+      "client": "",
+      "text": "A contract, three signatures and one handshake. Placeholder text: who signed what, and what it was for.",
+      "photos": [
+        { "src": "images/business-signing.jpg", "alt": "A handshake across the table", "caption": "The handshake." },
+        { "src": "images/signing-at-the-table.jpg", "alt": "Three people signing at a table", "caption": "Signing." },
+        { "src": "images/signing-by-the-canal.jpg", "alt": "The three signatories by the canal", "caption": "Outside afterwards, by the canal." }
+      ]
+    },
+    "travel": {
+      "kicker": "Travel",
+      "title": "Travel notes",
+      "place": "Japan",
+      "client": "",
+      "text": "Personal work from the road.",
+      "photos": [
+        { "src": "images/travel-japan.jpg", "alt": "Vending machines lit up in a shopping arcade", "caption": "Vending machines in a shopping arcade." }
+      ]
+    }
+  }
+  </script>
   <script src="js/main.js" defer></script>
 </body>
 </html>
