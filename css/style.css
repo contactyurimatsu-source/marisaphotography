@@ -122,7 +122,7 @@ a:focus-visible .photo img, .photo.is-revealed img { filter: grayscale(0) contra
 /* ---------- Cover ---------- */
 .cover {
   position: relative;
-  height: max(29rem, calc(100svh - var(--bar) - var(--band)));
+  height: var(--ch);
   display: grid;
   grid-template-columns: repeat(12, minmax(0, 1fr));
   grid-template-rows: auto 1fr;
@@ -132,11 +132,15 @@ a:focus-visible .photo img, .photo.is-revealed img { filter: grayscale(0) contra
   isolation: isolate;
 }
 .cover {
-  /* --n1 is the size of MARISA; PHOTOGRAPHY is set to the same width.
-     The block takes at most ~72% of the width so the portrait has its own
-     space at the end and only touches the last letters. */
+  /* Three zones across the cover: name + byline on the left, the portrait
+     in the middle, the headline on the right.
+     --n1 = size of MARISA (PHOTOGRAPHY is set to the same width),
+     --ch = cover height, --pw = portrait width (from the PNG's proportions). */
   --w: calc(100vw - 2 * var(--margin));
-  --n1: min(calc(var(--w) * .72 / 3.68), 27svh);
+  --n1: min(calc(var(--w) * .56 / 3.68), 27svh);
+  --ch: max(29rem, calc(100svh - var(--bar) - var(--band)));
+  --pw: min(calc(var(--ch) * .97 * 600 / 1359), calc(var(--w) * .25));
+  --px: calc(var(--margin) + var(--n1) * 3.42);   /* portrait's left edge */
 }
 .cover__name {
   grid-column: 1 / -1; grid-row: 1;
@@ -165,20 +169,26 @@ a:focus-visible .photo img, .photo.is-revealed img { filter: grayscale(0) contra
 .cover__portrait {
   position: absolute; z-index: 2;
   /* starts just before the end of the name: overlaps only the edge of the last letters */
-  left: calc(var(--margin) + var(--n1) * 3.42);
+  left: var(--px);
   bottom: 0;
-  height: 97%;
+  width: var(--pw);
   aspect-ratio: 600 / 1359;
 }
 .cover__portrait img { object-fit: contain; object-position: bottom; }
 
 .cover__left  { grid-column: 1 / span 3; grid-row: 2; align-self: start; margin-top: clamp(1.25rem, 4svh, 3rem); position: relative; z-index: 3; display: grid; gap: 2rem; justify-items: start; }
-.cover__right { grid-column: 5 / span 4; grid-row: 2; align-self: end;    position: relative; z-index: 3; }
+.cover__right {
+  /* the space to the right of the portrait */
+  position: absolute; z-index: 3;
+  left: calc(var(--px) + var(--pw) + var(--gutter) * 1.5);
+  right: var(--margin);
+  bottom: clamp(1.5rem, 4svh, 3rem);
+}
 
 .cover__headline {
   font-family: var(--title);
   font-weight: 700;
-  font-size: clamp(1.9rem, .9rem + 2.3vw, 3.4rem);
+  font-size: clamp(1.6rem, .5rem + 2.4vw, 3.4rem);
   line-height: .92;
   letter-spacing: -.05em;
   max-width: 9ch;
@@ -455,6 +465,7 @@ a:focus-visible .photo img, .photo.is-revealed img { filter: grayscale(0) contra
    Responsive
    ========================================================= */
 @media (max-width: 1000px) {
+  .cover { --n1: min(calc(var(--w) * .5 / 3.68), 27svh); }
   .series-band { grid-template-columns: 1fr; gap: 1rem; height: auto; }
   .entry, .entry:first-child, .entry:last-child { padding: 0; border-left: 0; grid-template-columns: 7rem 1fr; }
   .entry + .entry { border-top: 1px solid var(--rule-on-ink); padding-top: 1rem; }
@@ -473,6 +484,7 @@ a:focus-visible .photo img, .photo.is-revealed img { filter: grayscale(0) contra
   .cover .kicker { display: none; }
   .cover { --n1: calc(var(--w) / 3.68); }
   .cover__portrait { position: relative; grid-column: 7 / -1; justify-self: end; grid-row: 2; left: auto; height: auto; width: 100%; margin-top: -3vw; }
+  .cover__right { position: relative; left: auto; right: auto; bottom: auto; }
   .cover__left  { grid-column: 1 / 7; grid-row: 2; align-self: end; margin: 0 0 1rem; }
   .byline { flex-direction: column; align-items: flex-start; gap: .6rem; }
   .cover__right { grid-column: 1 / -1; grid-row: 3; margin-top: 1.75rem; }
