@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Marisa — Photography</title>
-  <meta name="description" content="Photographer for business events, social events and business portraits. Available for freelance commissions in Germany and abroad.">
+  <meta name="description" content="Marisa, photographer for business events, social events and business portraits. Based in Willich / Düsseldorf, available for freelance commissions.">
   <link rel="preload" href="Fonts/Manrope/Manrope-VariableFont_wght.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -18,7 +18,7 @@
       <a href="travel.html">Travel</a>
       <a href="about.html">About</a>
     </nav>
-    <a class="masthead__mark" href="index.html">Marisa</a>
+    <a class="masthead__mark" href="index.html">Marisa Photography</a>
     <div class="masthead__right">
       <div class="masthead__lang" aria-label="Language">
         <span aria-current="true">EN</span>
@@ -31,25 +31,28 @@
   <main id="main">
 
     <!-- ============ COVER (paper) ============
-         The portrait is a cut-out PNG (transparent background) that stands
-         in front of the name, like a magazine cover. -->
+         Name and "Photography" set as one masthead block; the cut-out
+         portrait (transparent PNG) stands in front of both lines. -->
     <section class="cover paper" aria-label="Introduction">
-      <h1 class="cover__name" aria-label="Maris, photographer">Maris</h1>
+      <h1 class="cover__name" aria-label="Marisa Photography">
+        <span class="cover__name-1">Marisa</span>
+        <span class="cover__name-2">Photography</span>
+      </h1>
 
       <figure class="photo photo--cutout cover__portrait">
-        <img src="images/marisa-cover.png" alt="Maris, looking back over her shoulder" width="600" height="1359" fetchpriority="high">
+        <img src="images/marisa-cover.png" alt="Marisa, looking back over her shoulder" width="600" height="1359" fetchpriority="high">
       </figure>
 
       <div class="cover__left">
         <a class="byline" href="about.html">
-          <span class="photo byline__img"><img src="images/maris-byline.jpg" alt="" width="240" height="240"></span>
+          <span class="photo byline__img"><img src="images/marisa-byline.jpg" alt="" width="240" height="240"></span>
           <span class="byline__text">
             <span class="byline__by">Words and pictures by</span>
             <span class="byline__name">Marisa</span>
             <span class="byline__more">About me</span>
           </span>
         </a>
-        <p class="kicker">Event and business<br>photographer,<br>Germany</p>
+        <p class="kicker">Event and business<br>photographer,<br>Willich / Düsseldorf</p>
       </div>
 
       <div class="cover__right">
@@ -62,7 +65,7 @@
     <!-- ============ THE THREE SERIES (ink) — visible on the first screen ============ -->
     <section class="series-band ink" id="work" aria-label="Work">
       <a class="entry" href="#business-events">
-        <span class="photo entry__img"><img src="images/placeholders/business-events-1.jpg" alt="Placeholder: keynote speaker on stage" width="1200" height="1500"></span>
+        <span class="photo entry__img"><img src="images/twin-vote-room.jpg" alt="A conference room voting with red and green cards" width="2400" height="1350"></span>
         <span class="entry__text">
           <span class="entry__no">01 &nbsp; Events</span>
           <span class="entry__title">Business events</span>
@@ -70,7 +73,7 @@
         </span>
       </a>
       <a class="entry" href="#social-events">
-        <span class="photo entry__img"><img src="images/placeholders/social-events-1.jpg" alt="Placeholder: guests dancing at a party" width="1200" height="1600"></span>
+        <span class="photo entry__img"><img src="images/social-stilt-walkers.jpg" alt="Stilt walkers in costume greeting a child at a street parade" width="2400" height="1600" style="object-position: 55% 40%"></span>
         <span class="entry__text">
           <span class="entry__no">02 &nbsp; Celebrations</span>
           <span class="entry__title">Social events</span>
@@ -80,50 +83,70 @@
       <a class="entry" href="#business-photography">
         <span class="photo entry__img"><img src="images/business-signing.jpg" alt="Three people shaking hands at a contract signing" width="2400" height="1600" style="object-position: 58% 50%"></span>
         <span class="entry__text">
-          <span class="entry__no">03 &nbsp; Portraits</span>
+          <span class="entry__no">03 &nbsp; Companies</span>
           <span class="entry__title">Business photography</span>
           <span class="entry__more">See the series</span>
         </span>
       </a>
     </section>
 
-    <!-- ============ FEATURED SPREAD (paper) ============ -->
+    <!-- ============ FEATURED STORY: Twin conference, Cologne (paper) ============ -->
     <section class="spread paper" id="business-events" aria-labelledby="spread-title">
-      <p class="spread__meta">Featured story<br>Business photography</p>
+      <p class="spread__meta">Featured story<br>Business events, Cologne, November 2026</p>
       <figure class="photo spread__main">
-        <img src="images/business-signing.jpg" alt="A handshake across the table after signing a contract, in a room overlooking canal houses" width="2400" height="1600" loading="lazy">
+        <img src="images/twin-vote-back.jpg" alt="Guests at the Fördermittel Experten Konferenz raise red and green cards to vote" width="2400" height="1350" loading="lazy">
       </figure>
       <h2 class="spread__title" id="spread-title">
         <!-- Two copies of the title: light where it crosses the photograph, dark where it sits on paper -->
-        <span class="spread__t spread__t--photo">The<br>signing</span>
-        <span class="spread__t spread__t--paper" aria-hidden="true">The<br>signing</span>
+        <span class="spread__t spread__t--photo">Red card,<br>green card</span>
+        <span class="spread__t spread__t--paper" aria-hidden="true">Red card,<br>green card</span>
       </h2>
       <figure class="photo spread__second">
-        <img src="images/placeholders/feature-2.jpg" alt="Placeholder: speaker backstage before going on" width="1200" height="1500" loading="lazy">
+        <img src="images/twin-speaker.jpg" alt="A speaker in a brown suit leans in to answer a guest's question" width="1800" height="1467" loading="lazy">
       </figure>
       <div class="spread__text">
-        <p class="dropcap">A contract, three signatures and one handshake. Placeholder text: a few lines about the client and the day, written the way a magazine would introduce it.</p>
-        <a class="link" href="#business-events">Read the story</a>
+        <p class="dropcap">Grant-funding experts met for Twin's Fördermittel Experten Konferenz at smartvillage Köln-Mülheim on 12 November 2026: talks, a panel, hands-on sessions, and a room that voted with red and green cards.</p>
+        <a class="link" href="#twin-gallery">More from the day</a>
       </div>
+    </section>
+
+    <!-- ============ MORE FROM THE DAY (paper) ============ -->
+    <section class="gallery paper" id="twin-gallery" aria-label="More photographs from the Twin conference">
+      <figure class="gallery__item g1">
+        <span class="photo"><img src="images/twin-vote-room.jpg" alt="The whole room raises red and green cards" width="2400" height="1350" loading="lazy"></span>
+        <figcaption>The whole room votes.</figcaption>
+      </figure>
+      <figure class="gallery__item g2">
+        <span class="photo"><img src="images/twin-team.jpg" alt="Six men in suits laughing together against a red wall" width="2000" height="1186" loading="lazy"></span>
+        <figcaption>Speakers and hosts at the end of the day.</figcaption>
+      </figure>
+      <figure class="gallery__item g3">
+        <span class="photo"><img src="images/twin-panel.jpg" alt="A panellist speaks into a microphone while two others listen" width="2000" height="1125" loading="lazy"></span>
+        <figcaption>The panel.</figcaption>
+      </figure>
+      <figure class="gallery__item g4">
+        <span class="photo"><img src="images/twin-question.jpg" alt="A guest in a cap asks a question from the floor" width="2000" height="1125" loading="lazy"></span>
+        <figcaption>A question from the floor.</figcaption>
+      </figure>
     </section>
 
     <!-- ============ TWO MORE STORIES (paper) ============ -->
     <section class="pair paper" aria-label="More stories">
       <article class="pair__item" id="social-events">
         <figure class="photo pair__img">
-          <img src="images/placeholders/social-events-2.jpg" alt="Placeholder: a toast at a dinner table" width="1300" height="1300" loading="lazy">
+          <img src="images/social-stilt-walkers.jpg" alt="Stilt walkers in silver and black costumes reach down to a child at a street parade" width="2400" height="1600" loading="lazy">
         </figure>
         <p class="pair__meta">Social events</p>
-        <h3 class="pair__title">A wedding in the garden</h3>
-        <p class="pair__text">Placeholder text: a few lines about the day and the people in it.</p>
+        <h3 class="pair__title">The parade comes to town</h3>
+        <p class="pair__text">Placeholder text: where and when, and what the day was like.</p>
       </article>
       <article class="pair__item pair__item--low" id="business-photography">
         <figure class="photo pair__img">
-          <img src="images/placeholders/business-photography-2.jpg" alt="Placeholder: team at work in an office" width="1200" height="1500" loading="lazy">
+          <img src="images/business-signing.jpg" alt="A handshake across the table after signing a contract, in a room overlooking canal houses" width="2400" height="1600" loading="lazy">
         </figure>
         <p class="pair__meta">Business photography</p>
-        <h3 class="pair__title">New faces for a design studio</h3>
-        <p class="pair__text">Placeholder text: what the client needed and how the portraits are used.</p>
+        <h3 class="pair__title">The signing</h3>
+        <p class="pair__text">A contract, three signatures and one handshake. Placeholder text: a few lines about the client.</p>
       </article>
     </section>
 
@@ -142,7 +165,7 @@
     <!-- ============ CLOSING PORTRAIT + CONTACT (paper) ============ -->
     <section class="closing paper" id="contact" aria-labelledby="contact-title">
       <figure class="photo closing__img">
-        <img src="images/placeholders/closing-portrait.jpg" alt="Placeholder: portrait of Maris" width="1600" height="1400" loading="lazy">
+        <img src="images/placeholders/closing-portrait.jpg" alt="Placeholder: portrait of Marisa" width="1600" height="1400" loading="lazy">
       </figure>
       <div class="closing__text">
         <h2 class="closing__title" id="contact-title">Book a shoot.</h2>
@@ -150,14 +173,14 @@
         <dl class="contact-list">
           <dt>Email</dt><dd><a href="mailto:hello@example.com">hello@example.com</a></dd>
           <dt>Instagram</dt><dd><a href="#">@yourhandle</a></dd>
-          <dt>Based in</dt><dd>Germany, travelling on request</dd>
+          <dt>Based in</dt><dd>Willich / Düsseldorf, travelling on request</dd>
         </dl>
       </div>
     </section>
   </main>
 
   <footer class="footer ink">
-    <p>© 2026 Marisa</p>
+    <p>© 2026 Marisa Photography</p>
     <p><a href="about.html">About</a> &nbsp; <a href="travel.html">Travel</a> &nbsp; <a href="#main">Back to top</a></p>
   </footer>
 
