@@ -392,14 +392,16 @@ a:focus-visible .photo img, .photo.is-revealed img { filter: grayscale(0) contra
 
 /* ---------- Closing portrait + contact ---------- */
 .closing {
+  /* the last page: a big call to action beside the contact details, closed by a heavy rule */
   display: grid;
   grid-template-columns: repeat(12, minmax(0, 1fr));
   column-gap: var(--gutter);
-  align-items: center;
+  align-items: end;
+  margin: 0 var(--margin);
+  padding: clamp(4rem, 8vw, 7rem) 0 clamp(4rem, 8vw, 6rem);
 }
-.closing__img { grid-column: 1 / span 7; aspect-ratio: 8 / 7; }
-.closing__text { grid-column: 9 / -1; padding: 3rem var(--margin) 3rem 0; }
-.closing__title { font-family: var(--title); font-weight: 800; font-size: clamp(3rem, 1rem + 5vw, 6.5rem); line-height: .85; letter-spacing: -.065em; margin-bottom: 1.75rem; }
+.closing__title { grid-column: 1 / span 7; font-family: var(--title); font-weight: 800; font-size: clamp(3.5rem, 1rem + 9vw, 11rem); line-height: .82; letter-spacing: -.07em; }
+.closing__text { grid-column: 9 / -1; }
 .closing .kicker { margin-bottom: 2rem; }
 .contact-list { display: grid; grid-template-columns: auto 1fr; column-gap: 1.5rem; row-gap: .6rem; align-items: baseline; }
 .contact-list dt { color: var(--ink-soft); font-size: .6875rem; }
@@ -588,8 +590,8 @@ a:focus-visible .photo img, .photo.is-revealed img { filter: grayscale(0) contra
   .aside-travel__img, .aside-travel__text { grid-column: 1 / -1; }
   .aside-travel__text { margin-top: 1.25rem; }
 
-  .closing__img { grid-column: 1 / -1; }
-  .closing__text { grid-column: 1 / -1; padding: 2.5rem var(--margin) 3.5rem; }
+  .closing__title, .closing__text { grid-column: 1 / -1; }
+  .closing__text { margin-top: 2rem; }
 
   .article-head__meta, .article-head__title, .article-head__byline { grid-column: 1 / -1; }
   .article-head__meta { margin-bottom: 1.5rem; }
