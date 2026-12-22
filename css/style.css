@@ -117,7 +117,9 @@ a:focus-visible .photo img, .photo.is-revealed img { filter: grayscale(0) contra
 .masthead.show-mark .masthead__mark, .page .masthead__mark { opacity: 1; }
 .masthead__right { display: flex; justify-content: flex-end; gap: clamp(1.25rem, 3vw, 3rem); }
 .masthead__lang { display: flex; gap: .9rem; }
-.masthead__lang .is-soon { opacity: .4; cursor: not-allowed; }
+.masthead__lang a { text-decoration: none; opacity: .5; border-bottom: 1px solid transparent; }
+.masthead__lang a:hover { opacity: 1; border-bottom-color: currentColor; }
+.masthead__lang [aria-current] { border-bottom: 1px solid currentColor; }
 
 /* ---------- Cover ---------- */
 .cover {
@@ -554,7 +556,11 @@ a:focus-visible .photo img, .photo.is-revealed img { filter: grayscale(0) contra
   :root { --bar: 3.25rem; }
   .masthead { grid-template-columns: 1fr auto; }
   .masthead__mark { display: none; }
-  .masthead__lang { display: none; }
+  .masthead__lang { gap: .6rem; }
+  .masthead__right { gap: 1rem; }
+  .masthead__cta { display: none; }          /* on phones: contact is reached from the cover and the end of the page */
+  .masthead__nav a, .masthead__lang { white-space: nowrap; }
+  .masthead__nav, .masthead__right { font-size: .75rem; letter-spacing: .12em; }
   .masthead__nav { gap: 1rem; }
 
   .cover { height: auto; grid-template-rows: auto auto auto auto; padding-bottom: 2rem; }

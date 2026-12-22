@@ -45,17 +45,23 @@
   var series;
   try { series = JSON.parse(dataEl.textContent); } catch (e) { return; }
 
+  // interface words in the page's language (English or German)
+  var de = (document.documentElement.lang || '').indexOf('de') === 0;
+  var T = de
+    ? { viewer: 'Fotoansicht', prev: 'Zurück', prevL: 'Vorheriges Foto', next: 'Weiter', nextL: 'Nächstes Foto', close: 'Schließen', photo: 'Foto', of: ' von ', seeAll: function (n) { return 'Alle ' + n + ' Fotos ansehen'; }, larger: 'Größer ansehen: ' }
+    : { viewer: 'Photo viewer', prev: 'Previous', prevL: 'Previous photo', next: 'Next', nextL: 'Next photo', close: 'Close', photo: 'Photo', of: ' of ', seeAll: function (n) { return 'See all ' + n + ' photos'; }, larger: 'View larger: ' };
+
   var dlg = document.createElement('dialog');
   dlg.className = 'lb';
-  dlg.setAttribute('aria-label', 'Photo viewer');
+  dlg.setAttribute('aria-label', T.viewer);
   dlg.innerHTML =
     '<div class="lb__stage">' +
       '<img class="lb__img" alt="">' +
-      '<button class="lb__nav lb__nav--prev" type="button" aria-label="Previous photo">Previous</button>' +
-      '<button class="lb__nav lb__nav--next" type="button" aria-label="Next photo">Next</button>' +
+      '<button class="lb__nav lb__nav--prev" type="button" aria-label="' + T.prevL + '">' + T.prev + '</button>' +
+      '<button class="lb__nav lb__nav--next" type="button" aria-label="' + T.nextL + '">' + T.next + '</button>' +
     '</div>' +
     '<aside class="lb__info">' +
-      '<button class="lb__close" type="button">Close</button>' +
+      '<button class="lb__close" type="button">' + T.close + '</button>' +
       '<p class="lb__kicker"></p>' +
       '<h2 class="lb__title"></h2>' +
       '<p class="lb__place"></p>' +
@@ -91,7 +97,7 @@
         b.type = 'button';
         b.className = 'lb__thumb';
         b.setAttribute('role', 'listitem');
-        b.setAttribute('aria-label', 'Photo ' + (k + 1) + ': ' + (ph.caption || ph.alt || ''));
+        b.setAttribute('aria-label', T.photo + ' ' + (k + 1) + ': ' + (ph.caption || ph.alt || ''));
         var t = document.createElement('img');
         t.src = ph.src; t.alt = ''; t.loading = 'lazy';
         b.appendChild(t);
@@ -102,7 +108,7 @@
     img.src = p.src;
     img.alt = p.alt || '';
     q('.lb__caption').textContent = p.caption || '';
-    q('.lb__count').textContent = (index + 1) + ' of ' + n;
+    q('.lb__count').textContent = (index + 1) + T.of + n;
     var single = n < 2;
     q('.lb__nav--prev').hidden = single;
     q('.lb__nav--next').hidden = single;
@@ -146,7 +152,7 @@
   document.querySelectorAll('[data-open-series]').forEach(function (b) {
     var key = b.getAttribute('data-open-series');
     if (!series[key]) { b.hidden = true; return; }
-    b.textContent = 'See all ' + series[key].photos.length + ' photos';
+    b.textContent = T.seeAll(series[key].photos.length);
     b.addEventListener('click', function () { open(key, 0); });
   });
 
@@ -156,7 +162,7 @@
     box.classList.add('is-zoomable');
     box.setAttribute('role', 'button');
     box.setAttribute('tabindex', '0');
-    box.setAttribute('aria-label', 'View larger: ' + (el.alt || 'photo'));
+    box.setAttribute('aria-label', T.larger + (el.alt || T.photo));
     var go = function () { open(el.getAttribute('data-series'), parseInt(el.getAttribute('data-index') || '0', 10)); };
     box.addEventListener('click', go);
     box.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });

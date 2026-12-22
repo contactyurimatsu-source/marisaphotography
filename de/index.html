@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marisa — Fotografie</title>
+  <meta name="description" content="Marisa, Fotografin für Hochzeiten, Feiern, Business-Events und Businessfotografie. Aus Willich / Düsseldorf, freiberuflich buchbar.">
+  <link rel="preload" href="../Fonts/Manrope/Manrope-VariableFont_wght.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Zum Inhalt springen</a>
+
+  <!-- ============ MASTHEAD (same on every page) ============ -->
+  <header class="masthead on-paper">
+    <nav class="masthead__nav" aria-label="Hauptmenü">
+      <a href="index.html#work">Arbeiten</a>
+      <a href="travel.html">Reisen</a>
+      <a href="about.html">Über mich</a>
+    </nav>
+    <a class="masthead__mark" href="index.html">Marisa Fotografie</a>
+    <div class="masthead__right">
+      <div class="masthead__lang" aria-label="Sprache">
+        <a href="../index.html" hreflang="en" lang="en" title="English version">EN</a>
+        <span aria-current="true">DE</span>
+      </div>
+      <a class="masthead__cta" href="#contact">Kontakt</a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ COVER (paper) ============
+         Name and "Photography" set as one masthead block; the cut-out
+         portrait (transparent PNG) stands in front of both lines. -->
+    <section class="cover paper" aria-label="Einleitung">
+      <h1 class="cover__name" aria-label="Marisa Fotografie">
+        <span class="cover__name-1">Marisa</span>
+        <span class="cover__name-2">Fotografie</span>
+      </h1>
+
+      <figure class="photo photo--cutout cover__portrait">
+        <img src="../images/marisa-camera.png" alt="Marisa mit ihrer Kamera" width="1002" height="1043" fetchpriority="high">
+      </figure>
+
+      <div class="cover__left">
+        <a class="byline" href="about.html">
+          <span class="photo byline__img"><img src="../images/marisa-byline.jpg" alt="" width="240" height="240"></span>
+          <span class="byline__text">
+            <span class="byline__by">Text und Bild von</span>
+            <span class="byline__name">Marisa</span>
+            <span class="byline__more">Über mich</span>
+          </span>
+        </a>
+        <p class="kicker">Event- und<br>Businessfotografin,<br>Willich / Düsseldorf</p>
+      </div>
+
+      <div class="cover__right">
+        <p class="cover__headline">Bilder, die Ihren Leuten wirklich gefallen.</p>
+        <p class="cover__story">Mit meinem Hintergrund in Medien und Journalismus mache ich für Sie Bilder, die mehr sind als ein Standbild: Jedes erzählt Ihre Geschichte.</p>
+        <a class="link" href="#contact">Shooting buchen</a>
+      </div>
+    </section>
+
+    <!-- ============ IN THIS ISSUE (ink): previews that jump to each section ============ -->
+    <nav class="contents ink" id="work" aria-label="In dieser Ausgabe">
+      <a class="preview" href="#business-events">
+        <span class="preview__no">01</span>
+        <span class="preview__title">Business-Events</span>
+        <span class="preview__dek">Konferenzen, Firmentage und Produktstarts. In dieser Ausgabe: Rote Karte, grüne Karte.</span>
+        <span class="preview__more">Lesen</span>
+      </a>
+      <a class="preview" href="#celebrations">
+        <span class="preview__no">02</span>
+        <span class="preview__title">Hochzeiten und Feiern</span>
+        <span class="preview__dek">Die Verlobung, der Hochzeitstag und jedes Fest dazwischen.</span>
+        <span class="preview__more">Lesen</span>
+      </a>
+      <a class="preview" href="#business-photography">
+        <span class="preview__no">03</span>
+        <span class="preview__title">Businessfotografie</span>
+        <span class="preview__dek">Branding, Profilporträts und die Momente, die für Ihr Unternehmen zählen.</span>
+        <span class="preview__more">Lesen</span>
+      </a>
+    </nav>
+
+    <!-- ===================================================
+         SECTION 01: BUSINESS EVENT PHOTOGRAPHY
+         =================================================== -->
+    <section class="issue paper" id="business-events" aria-labelledby="business-events-title">
+    <header class="section-head">
+        <p class="section-head__no">01</p>
+        <h2 class="section-head__title" id="business-events-title">Business-Event-Fotografie</h2>
+        <p class="section-head__dek">Konferenzen, Produktstarts und Firmentage: die Vorträge, der Saal und die Gespräche dazwischen.</p>
+      </header>
+
+      <!-- Featured story: Twin conference, Cologne -->
+      <article class="spread" aria-labelledby="spread-title">
+        <p class="spread__meta">Titelgeschichte<br>Köln, November 2026<br>Kunde: Twin</p>
+        <figure class="photo spread__main">
+          <img data-series="twin" data-index="0" src="../images/twin-vote-back.jpg" alt="Gäste der Fördermittel Experten Konferenz stimmen mit roten und grünen Karten ab" width="2400" height="1350" loading="lazy">
+        </figure>
+        <h3 class="spread__title" id="spread-title">
+          <!-- Two copies of the title: light where it crosses the photograph, dark where it sits on paper -->
+          <span class="spread__t spread__t--photo">Rote Karte,<br>grüne Karte</span>
+          <span class="spread__t spread__t--paper" aria-hidden="true">Rote Karte,<br>grüne Karte</span>
+        </h3>
+        <figure class="photo spread__second">
+          <img data-series="twin" data-index="1" src="../images/twin-speaker.jpg" alt="Ein Referent im braunen Anzug beugt sich vor, um die Frage eines Gastes zu beantworten" width="1800" height="1467" loading="lazy">
+        </figure>
+        <div class="spread__text">
+          <p class="dropcap">Fördermittel-Expertinnen und -Experten trafen sich am 12. November 2026 zur Fördermittel Experten Konferenz von Twin im smartvillage Köln-Mülheim: Vorträge, ein Panel, Praxis-Sessions und ein Saal, der mit roten und grünen Karten abstimmte.</p>
+          <button class="link open-series" type="button" data-open-series="twin">Alle Fotos ansehen</button>
+        </div>
+      </article>
+
+      <section class="gallery" id="twin-gallery" aria-label="Weitere Fotos von der Twin-Konferenz">
+        <figure class="gallery__item g1">
+          <span class="photo"><img data-series="twin" data-index="2" src="../images/twin-vote-room.jpg" alt="Der ganze Saal hebt rote und grüne Karten" width="2400" height="1350" loading="lazy"></span>
+          <figcaption>Der ganze Saal stimmt ab.</figcaption>
+        </figure>
+        <figure class="gallery__item g2">
+          <span class="photo"><img data-series="twin" data-index="3" src="../images/twin-team.jpg" alt="Sechs Männer in Anzügen lachen gemeinsam vor einer roten Wand" width="2000" height="1186" loading="lazy"></span>
+          <figcaption>Referenten und Gastgeber am Ende des Tages.</figcaption>
+        </figure>
+        <figure class="gallery__item g3">
+          <span class="photo"><img data-series="twin" data-index="4" src="../images/twin-panel.jpg" alt="Ein Panel-Teilnehmer spricht ins Mikrofon, zwei andere hören zu" width="2000" height="1125" loading="lazy"></span>
+          <figcaption>Das Panel.</figcaption>
+        </figure>
+        <figure class="gallery__item g4">
+          <span class="photo"><img data-series="twin" data-index="5" src="../images/twin-question.jpg" alt="Ein Gast mit Mütze stellt eine Frage aus dem Publikum" width="2000" height="1125" loading="lazy"></span>
+          <figcaption>Eine Frage aus dem Publikum.</figcaption>
+        </figure>
+      </section>
+
+      <div class="services-note" aria-labelledby="events-offer-title">
+        <div class="services-note__intro">
+          <h3 class="services-note__title" id="events-offer-title">Damit Ihr Event länger wirkt</h3>
+          <p class="services-note__pitch">Ihr Event ist an einem Tag vorbei. Die Bilder arbeiten weiter für Sie: Schicken Sie sie an alle, die dabei waren, teilen Sie sie auf LinkedIn und Ihrer Website, und zeigen Sie Stakeholdern, Sponsoren und den Gästen vom nächsten Jahr, wie Ihre Events sind.</p>
+        </div>
+        <ul class="services-note__list">
+          <li><span>Konferenzen und Kongresse</span><span>Die Vorträge, die Panels und der Saal</span></li>
+          <li><span>Firmentage und Produktstarts</span><span>Ihr Team, Ihre Gäste und der große Moment</span></li>
+          <li><span>Networking und Empfänge</span><span>Die Gespräche dazwischen</span></li>
+          <li><span>Nach dem Tag</span><span>Eine Online-Galerie zum Teilen mit Ihren Gästen</span></li>
+        </ul>
+        <a class="link" href="#contact">Fragen Sie nach Ihrem Event</a>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         SECTION 02: WEDDINGS AND CELEBRATIONS
+         =================================================== -->
+    <section class="issue ink" id="celebrations" aria-labelledby="celebrations-title">
+    <header class="section-head">
+        <p class="section-head__no">02</p>
+        <h2 class="section-head__title" id="celebrations-title">Hochzeits- und Feierfotografie</h2>
+        <p class="section-head__dek">Hochzeiten, Verlobungen und jedes Fest dazwischen, erzählt als Geschichte, auf die Sie noch viele Jahre später zurückblicken.</p>
+      </header>
+
+      <article class="lead" aria-labelledby="wedding-title">
+        <figure class="photo lead__img lead__img--tall">
+          <img data-series="wedding" data-index="0" src="../images/wedding-dandelions.jpg" alt="Zwei Frauen in Hochzeitskleidung pusten gemeinsam Pusteblumen" width="1831" height="1935" loading="lazy">
+        </figure>
+        <div class="lead__text">
+          <p class="pair__meta">Hochzeit</p>
+          <h3 class="lead__title" id="wedding-title">Ein Hochzeitstag</h3>
+          <p class="lead__dek">Von den ruhigen Momenten draußen bis zum Essen mit allen am Tisch.</p>
+          <figure class="photo lead__second">
+            <img data-series="wedding" data-index="1" src="../images/wedding-buffet.jpg" alt="Zwei Hochzeitsgäste lachen mit vollen Tellern vom Buffet" width="2048" height="1446" loading="lazy">
+          </figure>
+          <button class="link open-series" type="button" data-open-series="wedding">Alle Fotos ansehen</button>
+        </div>
+      </article>
+
+      <section class="pair" aria-label="Weitere Feiern">
+        <article class="pair__item">
+          <figure class="photo pair__img">
+            <img data-series="corso" data-index="0" src="../images/social-stilt-walkers.jpg" alt="Stelzenläufer in silbernen und schwarzen Kostümen reichen einem Kind bei einem Umzug die Hand" width="2400" height="1600" loading="lazy">
+          </figure>
+          <p class="pair__meta">Haarlem, Kunde: H&amp;L</p>
+          <h3 class="pair__title">Bloemencorso Haarlem</h3>
+          <p class="pair__text">Stelzenläufer, Kostüme und Menschenmengen, wenn der Blumenkorso durch Haarlem zieht.</p>
+          <button class="link open-series" type="button" data-open-series="corso">Alle Fotos ansehen</button>
+        </article>
+        <article class="pair__item pair__item--low">
+          <figure class="photo pair__img">
+            <img data-series="concert" data-index="0" src="../images/social-canal-concert.jpg" alt="Boote voller Menschen auf dem Wasser vor einer beleuchteten Konzertbühne in der Dämmerung" width="2400" height="1600" loading="lazy">
+          </figure>
+          <p class="pair__meta">Haarlem, Presse, Kunde: H&amp;L</p>
+          <h3 class="pair__title">Spaarnestad Concert</h3>
+          <p class="pair__text">Ein Open-Air-Konzert auf dem Wasser, fotografiert als Pressefotografin und Journalistin der Veranstaltung.</p>
+          <button class="link open-series" type="button" data-open-series="concert">Alle Fotos ansehen</button>
+        </article>
+      </section>
+
+      <div class="services-note" aria-labelledby="wedding-offer-title">
+        <div class="services-note__intro">
+          <h3 class="services-note__title" id="wedding-offer-title">Für Ihre Hochzeit</h3>
+          <p class="services-note__pitch">Ihre Hochzeit ist ein Tag. Die Bilder sind für all die Jahre danach: um gemeinsam zurückzublicken und um sie mit der Familie zu teilen, die nicht dabei sein konnte.</p>
+        </div>
+        <ul class="services-note__list">
+          <li><span>Verlobung</span><span>Verlobungsfeiern</span></li>
+          <li><span>Hochzeitstag</span><span>Vom Fertigmachen bis zum letzten Tanz</span></li>
+          <li><span>Vor- und Nachfeier</span><span>Der Abend vorher oder die Feier danach, mit Familie und Freunden</span></li>
+          <li><span>Paarshooting</span><span>Nur Sie beide, vor oder nach der Hochzeit</span></li>
+          <li><span>Fotobuch</span><span>Ein gedrucktes Buch Ihres Tages, von mir gestaltet</span></li>
+        </ul>
+        <a class="link" href="#contact">Hochzeitsfotos planen</a>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         SECTION 03: BUSINESS PHOTOGRAPHY
+         =================================================== -->
+    <section class="issue paper" id="business-photography" aria-labelledby="business-photography-title">
+    <header class="section-head">
+        <p class="section-head__no">03</p>
+        <h2 class="section-head__title" id="business-photography-title">Businessfotografie</h2>
+        <p class="section-head__dek">Branding, Profilporträts und die Momente, die für Ihr Unternehmen zählen.</p>
+      </header>
+
+      <article class="lead lead--flip" aria-labelledby="signing-title">
+        <figure class="photo lead__img">
+          <img data-series="signing" data-index="0" src="../images/business-signing.jpg" alt="Ein Handschlag über den Tisch nach einer Vertragsunterzeichnung, mit Blick auf Grachtenhäuser" width="2400" height="1600" loading="lazy">
+        </figure>
+        <div class="lead__text">
+          <p class="pair__meta">Haarlem, Kunde: Gemeente Haarlem</p>
+          <h3 class="lead__title" id="signing-title">Die Unterzeichnung</h3>
+          <p class="lead__dek">Ein Vertrag, drei Unterschriften und ein Handschlag.</p>
+          <figure class="photo lead__second">
+            <img data-series="signing" data-index="2" src="../images/signing-by-the-canal.jpg" alt="Die drei Unterzeichnenden draußen an der Gracht" width="2400" height="1600" loading="lazy">
+          </figure>
+          <button class="link open-series" type="button" data-open-series="signing">Alle Fotos ansehen</button>
+        </div>
+      </article>
+
+      <section class="services-note" aria-labelledby="branding-title">
+        <div class="services-note__intro">
+          <h3 class="services-note__title" id="branding-title">Branding- und Profilfotografie</h3>
+          <p class="services-note__pitch">Bilder, die zeigen, wer Sie sind und wie Sie arbeiten, für überall, wo man Sie sucht.</p>
+        </div>
+        <ul class="services-note__list">
+          <li><span>Profilporträts</span><span>Für Ihre Website, LinkedIn und die Presse</span></li>
+          <li><span>Teamfotos</span><span>Die Menschen hinter Ihrem Unternehmen, gemeinsam</span></li>
+          <li><span>Branding</span><span>Ihr Arbeitsplatz, Ihre Arbeit und Ihre Produkte</span></li>
+        </ul>
+        <a class="link" href="#contact">Fragen Sie nach einem Business-Shooting</a>
+      </section>
+    </section>
+
+    <!-- ============ TRAVEL TEASER (quiet, links to its own page) ============ -->
+    <section class="aside-travel ink" aria-label="Reisen">
+      <a class="aside-travel__link" href="travel.html">
+        <span class="photo aside-travel__img"><img src="../images/travel-japan.jpg" alt="" width="2400" height="1350" loading="lazy"></span>
+        <span class="aside-travel__text">
+          <span class="aside-travel__label">Zwischen den Aufträgen</span>
+          <span class="aside-travel__title">Reisenotizen</span>
+          <span class="link">Zu den Reisefotos</span>
+        </span>
+      </a>
+    </section>
+
+    <!-- ============ CLOSING PORTRAIT + CONTACT (paper) ============ -->
+    <section class="closing paper" id="contact" aria-labelledby="contact-title">
+      <h2 class="closing__title" id="contact-title">Shooting buchen.</h2>
+      <div class="closing__text">
+        <p class="kicker">Nennen Sie mir das Datum, den Ort<br>und wofür die Bilder sind.</p>
+        <dl class="contact-list">
+          <dt>E-Mail</dt><dd><a href="mailto:Marisa.louisa.lo@gmail.com">Marisa.louisa.lo@gmail.com</a></dd>
+          <dt>Telefon</dt><dd><a href="tel:+3124597651">+31 24597651</a></dd>
+          <dt>Standort</dt><dd>Willich / Düsseldorf, Reisen auf Anfrage</dd>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer ink">
+    <p>© 2026 Marisa Fotografie</p>
+    <p><a href="about.html">Über mich</a> &nbsp; <a href="travel.html">Reisen</a> &nbsp; <a href="#main">Nach oben</a></p>
+  </footer>
+
+
+  <!-- ============ PHOTO SERIES FOR THE POP-UP VIEWER ============
+       Edit the text here: series title, place, story and a caption per photo.
+       "src" is the photo file; the first photo of each series is the one on the page. -->
+  <script type="application/json" id="series-data">
+  {
+    "twin": {
+      "kicker": "Business-Events",
+      "title": "Fördermittel Experten Konferenz",
+      "place": "smartvillage Köln-Mülheim, 12. November 2026",
+      "client": "Kunde: Twin",
+      "text": "Ein Tag mit Vorträgen, einem Panel und Praxis-Sessions für Fördermittel-Fachleute. Die Gäste stimmten mit roten und grünen Karten über Fragen ab.",
+      "photos": [
+        { "src": "../images/twin-vote-back.jpg", "alt": "Gäste heben rote und grüne Karten zur Abstimmung", "caption": "Der Saal stimmt mit roten und grünen Karten ab." },
+        { "src": "../images/twin-speaker.jpg", "alt": "Ein Referent beugt sich zu einem Gast", "caption": "Ein Referent beantwortet am Tisch eine Frage." },
+        { "src": "../images/twin-vote-room.jpg", "alt": "Der ganze Saal hebt rote und grüne Karten", "caption": "Der ganze Saal stimmt ab." },
+        { "src": "../images/twin-team.jpg", "alt": "Sechs Männer lachen vor einer roten Wand", "caption": "Referenten und Gastgeber am Ende des Tages." },
+        { "src": "../images/twin-panel.jpg", "alt": "Ein Panel-Teilnehmer spricht, zwei hören zu", "caption": "Das Panel." },
+        { "src": "../images/twin-question.jpg", "alt": "Ein Gast mit Mütze stellt eine Frage", "caption": "Eine Frage aus dem Publikum." },
+        { "src": "../images/twin-on-stage.jpg", "alt": "Vier Moderatoren lächeln auf der Bühne", "caption": "Die Moderatoren nach der Praxis-Session." },
+        { "src": "../images/twin-networking.jpg", "alt": "Gäste im Gespräch an einem Stehtisch", "caption": "Gespräche zwischen den Sessions." }
+      ]
+    },
+    "wedding": {
+      "kicker": "Hochzeit",
+      "title": "Ein Hochzeitstag",
+      "place": "",
+      "client": "",
+      "text": "Von den ruhigen Momenten draußen bis zum Essen mit allen am Tisch.",
+      "photos": [
+        { "src": "../images/wedding-dandelions.jpg", "alt": "Zwei Frauen pusten gemeinsam Pusteblumen", "caption": "Ein Wunsch." },
+        { "src": "../images/wedding-buffet.jpg", "alt": "Zwei Gäste lachen mit vollen Tellern", "caption": "Das Essen ist serviert." }
+      ]
+    },
+    "corso": {
+      "kicker": "Feiern",
+      "title": "Bloemencorso Haarlem",
+      "place": "Haarlem",
+      "client": "Kunde: H&L",
+      "text": "Der Blumenkorso zieht durch Haarlem: Stelzenläufer, Kostüme und Menschenmengen entlang der Strecke.",
+      "photos": [
+        { "src": "../images/social-stilt-walkers.jpg", "alt": "Stelzenläufer reichen einem Kind die Hand", "caption": "Zwei Stelzenläufer reichen einem Kind in der Menge die Hand." },
+        { "src": "../images/corso-stilts-sky.jpg", "alt": "Stelzenläufer in Silber und Schwarz vor dem Himmel", "caption": "Silber und Schwarz, hoch über der Straße." },
+        { "src": "../images/corso-costumes.jpg", "alt": "Frauen in Tracht entlang der Strecke", "caption": "Trachten entlang der Strecke." },
+        { "src": "../images/corso-stilt-walker.jpg", "alt": "Ein Stelzenläufer in Gelb in einer Einkaufsstraße", "caption": "Ein Stelzenläufer in Gelb über der Einkaufsstraße." },
+        { "src": "../images/corso-bees.jpg", "alt": "Ein Bienenkostüm und ein riesiger Bienenwagen", "caption": "Die Bienen kommen." }
+      ]
+    },
+    "concert": {
+      "kicker": "Feiern, Presse",
+      "title": "Spaarnestad Concert",
+      "place": "Haarlem",
+      "client": "Kunde: H&L, gebucht als Pressefotografin und Journalistin",
+      "text": "Ein Open-Air-Konzert auf dem Wasser. Viele Zuschauer verfolgten es von Booten vor der Bühne.",
+      "photos": [
+        { "src": "../images/social-canal-concert.jpg", "alt": "Boote vor einer beleuchteten Bühne in der Dämmerung", "caption": "Die Boote füllen sich, während es dunkel wird." },
+        { "src": "../images/concert-stage-day.jpg", "alt": "Die Bühne und Boote bei Tageslicht", "caption": "Vor dem Konzert: die Bühne und die ersten Boote." },
+        { "src": "../images/concert-orchestra.jpg", "alt": "Das Orchester auf der Bühne in grünem Licht", "caption": "Auf der Bühne." }
+      ]
+    },
+    "signing": {
+      "kicker": "Businessfotografie",
+      "title": "Die Unterzeichnung",
+      "place": "Haarlem",
+      "client": "Kunde: Gemeente Haarlem (Stadt Haarlem)",
+      "text": "Ein Vertrag, drei Unterschriften und ein Handschlag.",
+      "photos": [
+        { "src": "../images/business-signing.jpg", "alt": "Ein Handschlag über den Tisch", "caption": "Der Handschlag." },
+        { "src": "../images/signing-at-the-table.jpg", "alt": "Drei Personen unterschreiben am Tisch", "caption": "Die Unterschrift." },
+        { "src": "../images/signing-by-the-canal.jpg", "alt": "Die drei Unterzeichnenden an der Gracht", "caption": "Danach draußen, an der Gracht." }
+      ]
+    },
+    "travel": {
+      "kicker": "Reisen",
+      "title": "Reisenotizen",
+      "place": "Japan",
+      "client": "",
+      "text": "Freie Arbeiten von unterwegs.",
+      "photos": [
+        { "src": "../images/travel-japan.jpg", "alt": "Beleuchtete Automaten in einer Einkaufspassage", "caption": "Automaten in einer Einkaufspassage." }
+      ]
+    }
+  }
+  </script>
+  <script src="../js/main.js" defer></script>
+</body>
+</html>
