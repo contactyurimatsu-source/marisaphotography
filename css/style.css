@@ -505,6 +505,9 @@ a:focus-visible .photo img, .photo.is-revealed img { filter: grayscale(0) contra
 .services { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--rule-on-paper); }
 .services li { display: flex; justify-content: space-between; gap: 1rem; padding: .8rem 0; border-bottom: 1px solid var(--rule-on-paper); }
 .services span:last-child { color: var(--ink-soft); text-align: right; }
+.article__img--cutout { aspect-ratio: 1002 / 1043; margin-left: 0; }
+.services--stacked li { display: grid; grid-template-columns: 9rem 1fr; }
+.services--stacked span:last-child { text-align: left; }
 .article__body .article__sign { margin-top: 3rem; text-indent: 0; }
 
 /* =========================================================
