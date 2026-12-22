@@ -62,100 +62,160 @@
       </div>
     </section>
 
-    <!-- ============ THE THREE SERIES (ink) — visible on the first screen ============ -->
-    <section class="series-band ink" id="work" aria-label="Work">
-      <a class="entry" href="#business-events">
-        <span class="photo entry__img"><img src="images/twin-vote-room.jpg" alt="A conference room voting with red and green cards" width="2400" height="1350"></span>
-        <span class="entry__text">
-          <span class="entry__no">01 &nbsp; Events</span>
-          <span class="entry__title">Business events</span>
-          <span class="entry__more">See the series</span>
-        </span>
+    <!-- ============ IN THIS ISSUE (ink): previews that jump to each section ============ -->
+    <nav class="contents ink" id="work" aria-label="In this issue">
+      <a class="preview" href="#business-events">
+        <span class="preview__no">01 &nbsp; Business events</span>
+        <span class="preview__title">Red card, green card</span>
+        <span class="preview__dek">A conference in Cologne where the whole room voted.</span>
+        <span class="preview__more">Read</span>
       </a>
-      <a class="entry" href="#social-events">
-        <span class="photo entry__img"><img src="images/social-stilt-walkers.jpg" alt="Stilt walkers in costume greeting a child at a street parade" width="2400" height="1600" style="object-position: 55% 40%"></span>
-        <span class="entry__text">
-          <span class="entry__no">02 &nbsp; Weddings and parties</span>
-          <span class="entry__title">Celebrations</span>
-          <span class="entry__more">See the series</span>
-        </span>
+      <a class="preview" href="#celebrations">
+        <span class="preview__no">02 &nbsp; Weddings and celebrations</span>
+        <span class="preview__title">The days you look back on</span>
+        <span class="preview__dek">A wedding, a flower parade and a concert on the water.</span>
+        <span class="preview__more">Read</span>
       </a>
-      <a class="entry" href="#business-photography">
-        <span class="photo entry__img"><img src="images/business-signing.jpg" alt="Three people shaking hands at a contract signing" width="2400" height="1600" style="object-position: 58% 50%"></span>
-        <span class="entry__text">
-          <span class="entry__no">03 &nbsp; Companies</span>
-          <span class="entry__title">Business photography</span>
-          <span class="entry__more">See the series</span>
-        </span>
+      <a class="preview" href="#business-photography">
+        <span class="preview__no">03 &nbsp; Business photography</span>
+        <span class="preview__title">Branding, profiles and the signing</span>
+        <span class="preview__dek">Pictures of your company and the people in it.</span>
+        <span class="preview__more">Read</span>
       </a>
-    </section>
+    </nav>
 
-    <!-- ============ FEATURED STORY: Twin conference, Cologne (paper) ============ -->
-    <section class="spread paper" id="business-events" aria-labelledby="spread-title">
-      <p class="spread__meta">Featured story<br>Business events, Cologne, November 2026</p>
-      <figure class="photo spread__main">
-        <img data-series="twin" data-index="0" src="images/twin-vote-back.jpg" alt="Guests at the Fördermittel Experten Konferenz raise red and green cards to vote" width="2400" height="1350" loading="lazy">
-      </figure>
-      <h2 class="spread__title" id="spread-title">
-        <!-- Two copies of the title: light where it crosses the photograph, dark where it sits on paper -->
-        <span class="spread__t spread__t--photo">Red card,<br>green card</span>
-        <span class="spread__t spread__t--paper" aria-hidden="true">Red card,<br>green card</span>
-      </h2>
-      <figure class="photo spread__second">
-        <img data-series="twin" data-index="1" src="images/twin-speaker.jpg" alt="A speaker in a brown suit leans in to answer a guest's question" width="1800" height="1467" loading="lazy">
-      </figure>
-      <div class="spread__text">
-        <p class="dropcap">Grant-funding experts met for Twin's Fördermittel Experten Konferenz at smartvillage Köln-Mülheim on 12 November 2026: talks, a panel, hands-on sessions, and a room that voted with red and green cards.</p>
-        <a class="link" href="#twin-gallery">More from the day</a>
-      </div>
-    </section>
+    <!-- ===================================================
+         SECTION 01: BUSINESS EVENT PHOTOGRAPHY
+         =================================================== -->
+    <section class="issue paper" id="business-events" aria-labelledby="business-events-title">
+    <header class="section-head">
+        <p class="section-head__no">01</p>
+        <h2 class="section-head__title" id="business-events-title">Business event photography</h2>
+        <p class="section-head__dek">Conferences, launches and company days: the talks, the room and the conversations in between.</p>
+      </header>
 
-    <!-- ============ MORE FROM THE DAY (paper) ============ -->
-    <section class="gallery paper" id="twin-gallery" aria-label="More photographs from the Twin conference">
-      <figure class="gallery__item g1">
-        <span class="photo"><img data-series="twin" data-index="2" src="images/twin-vote-room.jpg" alt="The whole room raises red and green cards" width="2400" height="1350" loading="lazy"></span>
-        <figcaption>The whole room votes.</figcaption>
-      </figure>
-      <figure class="gallery__item g2">
-        <span class="photo"><img data-series="twin" data-index="3" src="images/twin-team.jpg" alt="Six men in suits laughing together against a red wall" width="2000" height="1186" loading="lazy"></span>
-        <figcaption>Speakers and hosts at the end of the day.</figcaption>
-      </figure>
-      <figure class="gallery__item g3">
-        <span class="photo"><img data-series="twin" data-index="4" src="images/twin-panel.jpg" alt="A panellist speaks into a microphone while two others listen" width="2000" height="1125" loading="lazy"></span>
-        <figcaption>The panel.</figcaption>
-      </figure>
-      <figure class="gallery__item g4">
-        <span class="photo"><img data-series="twin" data-index="5" src="images/twin-question.jpg" alt="A guest in a cap asks a question from the floor" width="2000" height="1125" loading="lazy"></span>
-        <figcaption>A question from the floor.</figcaption>
-      </figure>
-    </section>
-
-    <!-- ============ TWO MORE STORIES (paper) ============ -->
-    <section class="pair paper" aria-label="More stories">
-      <article class="pair__item" id="social-events">
-        <figure class="photo pair__img">
-          <img data-series="corso" data-index="0" src="images/social-stilt-walkers.jpg" alt="Stilt walkers in silver and black costumes reach down to a child at a street parade" width="2400" height="1600" loading="lazy">
+      <!-- Featured story: Twin conference, Cologne -->
+      <article class="spread" aria-labelledby="spread-title">
+        <p class="spread__meta">Featured story<br>Cologne, November 2026</p>
+        <figure class="photo spread__main">
+          <img data-series="twin" data-index="0" src="images/twin-vote-back.jpg" alt="Guests at the Fördermittel Experten Konferenz raise red and green cards to vote" width="2400" height="1350" loading="lazy">
         </figure>
-        <p class="pair__meta">Celebrations, Haarlem</p>
-        <h3 class="pair__title">Bloemencorso Haarlem</h3>
-        <p class="pair__text">Stilt walkers, costumes and crowds as the flower parade comes through Haarlem.</p>
+        <h3 class="spread__title" id="spread-title">
+          <!-- Two copies of the title: light where it crosses the photograph, dark where it sits on paper -->
+          <span class="spread__t spread__t--photo">Red card,<br>green card</span>
+          <span class="spread__t spread__t--paper" aria-hidden="true">Red card,<br>green card</span>
+        </h3>
+        <figure class="photo spread__second">
+          <img data-series="twin" data-index="1" src="images/twin-speaker.jpg" alt="A speaker in a brown suit leans in to answer a guest's question" width="1800" height="1467" loading="lazy">
+        </figure>
+        <div class="spread__text">
+          <p class="dropcap">Grant-funding experts met for Twin's Fördermittel Experten Konferenz at smartvillage Köln-Mülheim on 12 November 2026: talks, a panel, hands-on sessions, and a room that voted with red and green cards.</p>
+          <button class="link open-series" type="button" data-open-series="twin">See all photos</button>
+        </div>
       </article>
-      <article class="pair__item pair__item--low" id="business-photography">
-        <figure class="photo pair__img">
+
+      <section class="gallery" id="twin-gallery" aria-label="More photographs from the Twin conference">
+        <figure class="gallery__item g1">
+          <span class="photo"><img data-series="twin" data-index="2" src="images/twin-vote-room.jpg" alt="The whole room raises red and green cards" width="2400" height="1350" loading="lazy"></span>
+          <figcaption>The whole room votes.</figcaption>
+        </figure>
+        <figure class="gallery__item g2">
+          <span class="photo"><img data-series="twin" data-index="3" src="images/twin-team.jpg" alt="Six men in suits laughing together against a red wall" width="2000" height="1186" loading="lazy"></span>
+          <figcaption>Speakers and hosts at the end of the day.</figcaption>
+        </figure>
+        <figure class="gallery__item g3">
+          <span class="photo"><img data-series="twin" data-index="4" src="images/twin-panel.jpg" alt="A panellist speaks into a microphone while two others listen" width="2000" height="1125" loading="lazy"></span>
+          <figcaption>The panel.</figcaption>
+        </figure>
+        <figure class="gallery__item g4">
+          <span class="photo"><img data-series="twin" data-index="5" src="images/twin-question.jpg" alt="A guest in a cap asks a question from the floor" width="2000" height="1125" loading="lazy"></span>
+          <figcaption>A question from the floor.</figcaption>
+        </figure>
+      </section>
+    </section>
+
+    <!-- ===================================================
+         SECTION 02: WEDDINGS AND CELEBRATIONS
+         =================================================== -->
+    <section class="issue ink" id="celebrations" aria-labelledby="celebrations-title">
+    <header class="section-head">
+        <p class="section-head__no">02</p>
+        <h2 class="section-head__title" id="celebrations-title">Wedding and celebration photography</h2>
+        <p class="section-head__dek">Weddings, engagements and every party in between, told as a story you can look back on many years later.</p>
+      </header>
+
+      <article class="lead" aria-labelledby="wedding-title">
+        <figure class="photo lead__img lead__img--tall">
+          <img data-series="wedding" data-index="0" src="images/wedding-dandelions.jpg" alt="Two women in wedding clothes blow on dandelions together" width="1831" height="1935" loading="lazy">
+        </figure>
+        <div class="lead__text">
+          <p class="pair__meta">Wedding</p>
+          <h3 class="lead__title" id="wedding-title">A wedding day</h3>
+          <p class="lead__dek">From the quiet moments outside to the dinner with everyone at the table.</p>
+          <figure class="photo lead__second">
+            <img data-series="wedding" data-index="1" src="images/wedding-buffet.jpg" alt="Two wedding guests laughing as they carry full plates from the buffet" width="2048" height="1446" loading="lazy">
+          </figure>
+          <button class="link open-series" type="button" data-open-series="wedding">See all photos</button>
+          <a class="link lead__link" href="#contact">Plan your wedding photos</a>
+        </div>
+      </article>
+
+      <section class="pair" aria-label="More celebrations">
+        <article class="pair__item">
+          <figure class="photo pair__img">
+            <img data-series="corso" data-index="0" src="images/social-stilt-walkers.jpg" alt="Stilt walkers in silver and black costumes reach down to a child at a street parade" width="2400" height="1600" loading="lazy">
+          </figure>
+          <p class="pair__meta">Celebrations, Haarlem</p>
+          <h3 class="pair__title">Bloemencorso Haarlem</h3>
+          <p class="pair__text">Stilt walkers, costumes and crowds as the flower parade comes through Haarlem.</p>
+          <button class="link open-series" type="button" data-open-series="corso">See all photos</button>
+        </article>
+        <article class="pair__item pair__item--low">
+          <figure class="photo pair__img">
+            <img data-series="concert" data-index="0" src="images/social-canal-concert.jpg" alt="Boats full of people on the water in front of a lit concert stage at dusk" width="2400" height="1600" loading="lazy">
+          </figure>
+          <p class="pair__meta">Celebrations, press, Haarlem</p>
+          <h3 class="pair__title">Spaarnestad Concert</h3>
+          <p class="pair__text">An open-air concert on the water, photographed as the event's press photographer and journalist.</p>
+          <button class="link open-series" type="button" data-open-series="concert">See all photos</button>
+        </article>
+      </section>
+    </section>
+
+    <!-- ===================================================
+         SECTION 03: BUSINESS PHOTOGRAPHY
+         =================================================== -->
+    <section class="issue paper" id="business-photography" aria-labelledby="business-photography-title">
+    <header class="section-head">
+        <p class="section-head__no">03</p>
+        <h2 class="section-head__title" id="business-photography-title">Business photography</h2>
+        <p class="section-head__dek">Branding, profile portraits and the moments that matter to your company.</p>
+      </header>
+
+      <article class="lead lead--flip" aria-labelledby="signing-title">
+        <figure class="photo lead__img">
           <img data-series="signing" data-index="0" src="images/business-signing.jpg" alt="A handshake across the table after signing a contract, in a room overlooking canal houses" width="2400" height="1600" loading="lazy">
         </figure>
-        <p class="pair__meta">Business photography</p>
-        <h3 class="pair__title">The signing</h3>
-        <p class="pair__text">A contract, three signatures and one handshake. Placeholder text: a few lines about the client.</p>
+        <div class="lead__text">
+          <p class="pair__meta">Business photography</p>
+          <h3 class="lead__title" id="signing-title">The signing</h3>
+          <p class="lead__dek">A contract, three signatures and one handshake.</p>
+          <figure class="photo lead__second">
+            <img data-series="signing" data-index="2" src="images/signing-by-the-canal.jpg" alt="The three signatories outside by the canal" width="2400" height="1600" loading="lazy">
+          </figure>
+          <button class="link open-series" type="button" data-open-series="signing">See all photos</button>
+        </div>
       </article>
-      <article class="pair__item pair__item--wide" id="spaarnestad-concert">
-        <figure class="photo pair__img">
-          <img data-series="concert" data-index="0" src="images/social-canal-concert.jpg" alt="Boats full of people on the water in front of a lit concert stage at dusk" width="2400" height="1600" loading="lazy">
-        </figure>
-        <p class="pair__meta">Celebrations, press, Haarlem</p>
-        <h3 class="pair__title">Spaarnestad Concert</h3>
-        <p class="pair__text">An open-air concert on the water, photographed as the event's press photographer and journalist.</p>
-      </article>
+
+      <section class="services-note" aria-labelledby="branding-title">
+        <h3 class="services-note__title" id="branding-title">Branding and profile photography</h3>
+        <ul class="services-note__list">
+          <li><span>Profile portraits</span><span>For your website, LinkedIn and the press</span></li>
+          <li><span>Team pictures</span><span>The people behind your company, together</span></li>
+          <li><span>Branding</span><span>Your workplace, your work and your products</span></li>
+        </ul>
+        <a class="link" href="#contact">Ask about a business shoot</a>
+      </section>
     </section>
 
     <!-- ============ TRAVEL TEASER (quiet, links to its own page) ============ -->
@@ -179,8 +239,8 @@
         <h2 class="closing__title" id="contact-title">Book a shoot.</h2>
         <p class="kicker">Tell me the date, the place<br>and what it's for.</p>
         <dl class="contact-list">
-          <dt>Email</dt><dd><a href="mailto:hello@example.com">hello@example.com</a></dd>
-          <dt>Instagram</dt><dd><a href="#">@yourhandle</a></dd>
+          <dt>Email</dt><dd><a href="mailto:Marisa.louisa.lo@gmail.com">Marisa.louisa.lo@gmail.com</a></dd>
+          <dt>Phone</dt><dd><a href="tel:+3124597651">+31 24597651</a></dd>
           <dt>Based in</dt><dd>Willich / Düsseldorf, travelling on request</dd>
         </dl>
       </div>
@@ -215,6 +275,17 @@
         { "src": "images/twin-networking.jpg", "alt": "Guests talking at a standing table", "caption": "Talking it over between sessions." }
       ]
     },
+    "wedding": {
+      "kicker": "Wedding",
+      "title": "A wedding day",
+      "place": "",
+      "client": "",
+      "text": "From the quiet moments outside to the dinner with everyone at the table.",
+      "photos": [
+        { "src": "images/wedding-dandelions.jpg", "alt": "Two women blow on dandelions together", "caption": "Making a wish." },
+        { "src": "images/wedding-buffet.jpg", "alt": "Two guests laughing with full plates", "caption": "Dinner is served." }
+      ]
+    },
     "corso": {
       "kicker": "Celebrations",
       "title": "Bloemencorso Haarlem",
@@ -246,7 +317,7 @@
       "title": "The signing",
       "place": "",
       "client": "",
-      "text": "A contract, three signatures and one handshake. Placeholder text: who signed what, and what it was for.",
+      "text": "A contract, three signatures and one handshake.",
       "photos": [
         { "src": "images/business-signing.jpg", "alt": "A handshake across the table", "caption": "The handshake." },
         { "src": "images/signing-at-the-table.jpg", "alt": "Three people signing at a table", "caption": "Signing." },

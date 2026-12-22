@@ -142,6 +142,14 @@
     if (Math.abs(dx) > 40) show(current, dx < 0 ? index + 1 : index - 1);
   });
 
+  // "See all photos" buttons: open the series at its first photo, and say how many there are
+  document.querySelectorAll('[data-open-series]').forEach(function (b) {
+    var key = b.getAttribute('data-open-series');
+    if (!series[key]) { b.hidden = true; return; }
+    b.textContent = 'See all ' + series[key].photos.length + ' photos';
+    b.addEventListener('click', function () { open(key, 0); });
+  });
+
   // make every photo with a series open the viewer
   document.querySelectorAll('img[data-series]').forEach(function (el) {
     var box = el.closest('.photo') || el;
